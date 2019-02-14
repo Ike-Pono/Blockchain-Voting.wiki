@@ -4,7 +4,8 @@
 
 > This is a Github repository devoted to building a better blockchain voting DApp. It is community maintained and we welcome contributions with links to all blockchain voting DApps out there on this wiki. 
 
-For discussions about the repository and its contents please use https://gitter.im/Ike-pono/blockchain-voting. Please see the https://github.com/Ike-Pono/blockchain-voting/blob/master/README.md for guidance on contributing to this wiki.
+For discussions about the repository and its contents please use https://gitter.im/Ike-pono/blockchain-voting. 
+Please see the https://github.com/Ike-Pono/blockchain-voting/blob/master/README.md for guidance on contributing to this wiki.
 
 ## Do It Yourself Blockchain Voting
 Join our community of developers new and old to code a new Blockchain voting DApp using this GitHub repository. Blockchain voting DApps must adhere to Open World Movement principles.
@@ -14,7 +15,7 @@ Join our community of developers new and old to code a new Blockchain voting DAp
 4.	Empowerment - Blockchain Voting DApps must be created to empower individuals of democratic societies and improve governance.
 
 
-## Voting DApps
+## Our pick of Cool Blockchain Voting DApps
 ### Choose Your Destiny and Know your Master
 https://chooseyourdestiny.herokuapp.com/?utm_source=StateOfTheDApps
 A simple Blockchain Voting DApp integrated with MetaMask for easy payment. 
