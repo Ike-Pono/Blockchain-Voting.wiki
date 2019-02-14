@@ -5,6 +5,7 @@
 > This is a Github repository devoted to building a better blockchain voting DApp. It is community maintained and we welcome contributions with links to all blockchain voting DApps out there on this wiki. 
 
 For discussions about the repository and its contents please use https://gitter.im/Ike-pono/blockchain-voting. 
+
 Please see the https://github.com/Ike-Pono/blockchain-voting/blob/master/README.md for guidance on contributing to this wiki.
 
 ## Do It Yourself Blockchain Voting
