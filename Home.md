@@ -2,7 +2,9 @@
 
 [![Documentation chat](https://img.shields.io/badge/gitter-Docs%20chat-4AB495.svg)](https://gitter.im/Ike-pono/blockchain-voting)
 
-> This is a Github repository devoted to building a better blockchain voting DApp. It is community maintained and we welcome contributions with links to all blockchain voting DApps out there on this wiki. For discussions about the repository and its contents please use https://gitter.im/Ike-pono/blockchain-voting. Please see the https://github.com/Ike-Pono/blockchain-voting/blob/master/README.md for guidance on contributing to this wiki.
+> This is a Github repository devoted to building a better blockchain voting DApp. It is community maintained and we welcome contributions with links to all blockchain voting DApps out there on this wiki. 
+
+For discussions about the repository and its contents please use https://gitter.im/Ike-pono/blockchain-voting. Please see the https://github.com/Ike-Pono/blockchain-voting/blob/master/README.md for guidance on contributing to this wiki.
 
 ## Do It Yourself Blockchain Voting
 Join our community of developers new and old to code a new Blockchain voting DApp using this GitHub repository. Blockchain voting DApps must adhere to Open World Movement principles.
